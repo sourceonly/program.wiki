@@ -12,4 +12,25 @@ celery -A myapp worker -l info -Q machine1
 #+END_SRC
 then you can monitor the output of the work via console 
 
-* one can submit tasks through celery_test, but make sure your python.exe(or python) is in your system PATH and myapp is in your PYTHONPATH 
+* celery test 
+- we predefined a series of function with can easily be tested
+
+#+BEGIN_SRC /bin/bash
+# first you still need to make your myworkapp and your celery_test.py under your PYTHONPATH
+# we can enter interactive mode of python console
+python  
+>> from myapp.agent import add
+>> res=add.delay(4,5)
+#+END_SRC
+
+- another example is that we can use predefined runprocess command to invoke system command 
+
+#+BEGIN_SRC /bin/bash
+python
+>> from myapp.agent import runprocess
+>> res=runprocess.apply_async(args=['dir','/home/test/a.out','/home/test/e.out'],queue='machine1',routing_key='machine1')
+#+END_SRC
+
+or function call as what is in sh file or bat file as command line
+
+

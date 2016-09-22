@@ -1,0 +1,4 @@
+
+* celery works use myapp as it repository 
+
+* one can submit tasks through celery_test, but make sure your python.exe(or python) is in your system PATH and myapp is in your PYTHONPATH 

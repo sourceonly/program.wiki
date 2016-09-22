@@ -4,4 +4,4 @@ Here rest a lot of practice code of myself, which may disappear without any warr
 
 * here is the updating list 
 
-- [[celery][A small instant demostrated how celery works]]
+- [[A small instant demostrated how celery works][celery]]

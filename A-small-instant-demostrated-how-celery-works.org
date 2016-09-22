@@ -1,4 +1,9 @@
-
+* package 
+get lastest package via www.github.com/sourceonly/program/python/celery
+   - myapp 
+     worker startup package
+   - celery_test 
+     code and script  for testing 
 * celery server
 To start celery as worker 
 #+BEGIN_SRC /bin/bash

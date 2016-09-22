@@ -1,7 +1,7 @@
 
 * celery server
 To start celery as worker 
-#+BEGIN_SCR /bin/bash
+#+BEGIN_SRC /bin/bash
 export PYTHONPATH=<path-to-our-myapp-location>
 celery -A myapp worker -l info
 #+END_SRC
@@ -10,5 +10,6 @@ or one might want to add queue to specifical worker
 <do PYTHONPATH here>
 celery -A myapp worker -l info -Q machine1
 #+END_SRC
+then you can monitor the output of the work via console 
 
 * one can submit tasks through celery_test, but make sure your python.exe(or python) is in your system PATH and myapp is in your PYTHONPATH 

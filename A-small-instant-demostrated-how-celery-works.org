@@ -1,8 +1,10 @@
 * package 
-get lastest package via www.github.com/sourceonly/program/python/celery
-   - myapp 
+get lastest package via [[https://www.github.com/sourceonly/program/python/celery]]
+   - [[https://www.github.com/sourceonly/program/python/celery/myapp][myapp]] 
+
      worker startup package
-   - celery_test 
+   - [[https://www.github.com/sourceonly/program/python/celery/celery_test][celery_test]]
+
      code and script  for testing 
 * celery server
 To start celery as worker 

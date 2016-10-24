@@ -1,0 +1,18 @@
+
+* access to the /etc/shadow 
+#+BEGIN_SRC C
+struct spwd * p=getspnam("username");
+printf("passwd=%s\n",p->sp_spwd);
+#+END_SRC
+
+* struct of the /etc/shadow 
+bigdata:$6$dgsEcbMj$rjqoKIiLcvY2XZv1hYJieV2a91W0LH0DsctmKjBC2bmWT2u2SLj4eI0g33UMOobjvpp/QJWZHvJwIWgjJm//a/:17008:0:99999:7:::
+<username>:<encrypt_passwd>:....
+<encrypt_passwd>: 
+$(type_code)$salt$<encrypt_read_passwd>
+
+one can use salt='$(type_code)$salt$' 
+#+BEGIN_SRC C
+crypt(input_passwd,salt)
+#+END_SRC
+to get encrypt_encrypt_passwd

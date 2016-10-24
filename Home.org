@@ -5,3 +5,5 @@ Here rest a lot of practice code of myself, which may disappear without any warr
 * here is the updating list 
 
 - [[A small instant demostrated how celery works][celery]]
+
+- [[Linux auth method][simple example of C code user auth]]

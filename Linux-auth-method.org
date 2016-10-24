@@ -6,13 +6,23 @@ printf("passwd=%s\n",p->sp_spwd);
 #+END_SRC
 
 * struct of the /etc/shadow 
+#+BEGIN_SRC bash
 bigdata:$6$dgsEcbMj$rjqoKIiLcvY2XZv1hYJieV2a91W0LH0DsctmKjBC2bmWT2u2SLj4eI0g33UMOobjvpp/QJWZHvJwIWgjJm//a/:17008:0:99999:7:::
+#+END_SRC
+format 
+#+BEGIN_SRC bash
 <username>:<encrypt_passwd>:....
-<encrypt_passwd>: 
+#+END_SRC
+<encrypt_passwd>:
+#+BEGIN_SRC bash 
 $(type_code)$salt$<encrypt_read_passwd>
-
-one can use salt='$(type_code)$salt$' 
+#+END_SRC
+this example 
+the whole password is $6$dgsEcbMj$rjqoKIiLcvY2XZv1hYJieV2a91W0LH0DsctmKjBC2bmWT2u2SLj4eI0g33UMOobjvpp/QJWZHvJwIWgjJm//a/
+one can use salt='$(type_code)$salt$'
+salt is $6$dgsEcbMj$
+if the real passwd is 'bigdata' 
 #+BEGIN_SRC C
-crypt(input_passwd,salt)
+crypt("bigdata","$6$dgsEcbMj$")
 #+END_SRC
 to get encrypt_encrypt_passwd
